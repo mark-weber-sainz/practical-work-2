@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Answers about DocuMind AI security, privacy, GDPR, supported formats, accuracy, plans, and onboarding."
+  />
+  <title>FAQ | DocuMind AI</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html" aria-label="DocuMind AI home">
+        <span class="brand-mark">DM</span>
+        <span>DocuMind AI</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="partners.html">Partners</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="faq-hero" class="container" aria-labelledby="faq-heading">
+      <p class="eyebrow">Help &amp; information</p>
+      <h1 id="faq-heading">Frequently Asked Questions</h1>
+      <p>
+        Learn how DocuMind AI is designed to handle private documents, cite its answers,
+        and support teams working with internal knowledge.
+      </p>
+    </section>
+
+    <nav class="container faq-categories" aria-label="FAQ categories">
+      <ul>
+        <li><a href="#security-privacy">Security &amp; Privacy</a></li>
+        <li><a href="#formats-technical">Supported Formats &amp; Technical Specs</a></li>
+        <li><a href="#gdpr-legal">GDPR &amp; Legal / Terms</a></li>
+        <li><a href="#accuracy">Accuracy &amp; Anti-Hallucination</a></li>
+        <li><a href="#plans-onboarding">Plans &amp; Onboarding</a></li>
+      </ul>
+    </nav>
+
+    <div id="faq-list" class="container">
+      <section id="security-privacy" class="faq-category" aria-labelledby="security-heading">
+        <h2 id="security-heading">Security &amp; Privacy</h2>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-encryption" type="button"
+              aria-expanded="false" aria-controls="faq-a-encryption">
+              How does DocuMind AI protect uploaded documents?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-encryption" hidden>
+            <p>
+              The product is designed around encrypted document handling and a private
+              retrieval workflow. Before using a production deployment, confirm its
+              encryption implementation, key management, access controls, and security
+              documentation with the provider.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-public-ai" type="button"
+              aria-expanded="false" aria-controls="faq-a-public-ai">
+              Why shouldn't I send confidential files to a public AI chatbot?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-public-ai" hidden>
+            <p>
+              Public AI services have different terms, privacy settings, and data-processing
+              practices. You may not know whether prompts or uploaded files are retained or
+              processed by additional providers. Follow your organization's policy and do
+              not upload confidential or personal data unless the service and configuration
+              have been approved for that data.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-workspace-access" type="button"
+              aria-expanded="false" aria-controls="faq-a-workspace-access">
+              Who should be able to access our private workspace?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-workspace-access" hidden>
+            <p>
+              Access should be limited to authorized members who need the information for
+              their work. Define workspace roles, permissions, and account lifecycle
+              procedures before importing real documents; available controls depend on the
+              selected deployment and plan.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="formats-technical" class="faq-category" aria-labelledby="formats-heading">
+        <h2 id="formats-heading">Supported Formats &amp; Technical Specs</h2>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-formats" type="button"
+              aria-expanded="false" aria-controls="faq-a-formats">
+              Which document formats can I upload?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-formats" hidden>
+            <p>
+              The planned supported formats are PDF, Microsoft Word (DOC and DOCX), and
+              Microsoft Excel (XLS and XLSX). File size, parsing, and content limits should
+              be confirmed for the specific deployment.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-plan-limits" type="button"
+              aria-expanded="false" aria-controls="faq-a-plan-limits">
+              What are the document, user, and request limits?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-plan-limits" hidden>
+            <ul>
+              <li>Starter: up to 50 documents, 3 users, and 500 requests per month.</li>
+              <li>Pro: up to 1,000 documents, 15 users, and unlimited requests.</li>
+              <li>
+                Enterprise: unlimited documents, with on-premise or private-cloud options,
+                SSO, and a dedicated API.
+              </li>
+            </ul>
+            <p>Limits and included features should be confirmed in the applicable plan terms.</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="gdpr-legal" class="faq-category" aria-labelledby="gdpr-heading">
+        <h2 id="gdpr-heading">GDPR &amp; Legal / Terms</h2>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-gdpr" type="button"
+              aria-expanded="false" aria-controls="faq-a-gdpr">
+              Does using DocuMind AI automatically make my organization GDPR-compliant?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-gdpr" hidden>
+            <p>
+              No. A tool cannot by itself guarantee GDPR compliance. The organization
+              remains responsible for its role, lawful basis, notices, access governance,
+              retention, and other obligations. DocuMind AI is intended to support
+              privacy-conscious document workflows; review the production configuration
+              and required contractual terms with your privacy or legal advisor.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-data-rights" type="button"
+              aria-expanded="false" aria-controls="faq-a-data-rights">
+              How should we handle data minimization and deletion requests?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-data-rights" hidden>
+            <p>
+              Upload only documents and personal data needed for the intended purpose.
+              Establish a documented retention schedule, and provide a process for locating
+              and deleting a document when required. For this demonstration, deletion
+              timing and effects on backups or subprocessors are not specified and must be
+              defined before production use.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-hosting-processors" type="button"
+              aria-expanded="false" aria-controls="faq-a-hosting-processors">
+              Where is data hosted, and which subprocessors may be involved?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-hosting-processors" hidden>
+            <p>
+              European or private hosting may be considered depending on the deployment.
+              Potential technical providers for a solution of this kind may include
+              Microsoft Azure, Mistral AI, and Pinecone; their actual roles, locations,
+              data flows, and contractual safeguards must be confirmed for the selected
+              configuration. Do not treat this example list as a verified production
+              subprocessor register.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="accuracy" class="faq-category" aria-labelledby="accuracy-heading">
+        <h2 id="accuracy-heading">Accuracy &amp; Anti-Hallucination</h2>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-hallucinations" type="button"
+              aria-expanded="false" aria-controls="faq-a-hallucinations">
+              How does RAG help prevent hallucinations?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-hallucinations" hidden>
+            <p>
+              Retrieval-Augmented Generation (RAG) retrieves relevant passages from the
+              organization's documents and uses them as evidence for an answer. This can
+              reduce unsupported responses, but it cannot guarantee that every answer is
+              correct. Users should check the cited passages, especially before making
+              legal, medical, financial, or employment decisions.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-citations" type="button"
+              aria-expanded="false" aria-controls="faq-a-citations">
+              What does a source citation show?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-citations" hidden>
+            <p>
+              The intended citation identifies the source document, page, and relevant
+              paragraph, with a link to the source when available. Citations help your team
+              verify an answer against the original text; they are not a substitute for
+              reviewing that text.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="plans-onboarding" class="faq-category" aria-labelledby="plans-heading">
+        <h2 id="plans-heading">Plans &amp; Onboarding</h2>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-plans" type="button"
+              aria-expanded="false" aria-controls="faq-a-plans">
+              Which plan should our organization choose?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-plans" hidden>
+            <p>
+              Starter is intended for a small evaluation within its document, user, and
+              request limits. Pro supports larger teams. Enterprise is intended for
+              organizations that need unlimited documents or options such as on-premise
+              or private-cloud deployment, SSO, and a dedicated API. Confirm current
+              availability and terms with the DocuMind AI team.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-onboarding" type="button"
+              aria-expanded="false" aria-controls="faq-a-onboarding">
+              What does onboarding involve?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-onboarding" hidden>
+            <p>
+              A typical onboarding plan identifies a focused use case, selects approved
+              documents, maps user access, tests retrieval and citations, and gathers
+              feedback before broader rollout. For a real deployment, agree on data
+              handling, retention, and security requirements before uploading live data.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" id="faq-q-demo-data" type="button"
+              aria-expanded="false" aria-controls="faq-a-demo-data">
+              Can I upload real confidential documents to this academic demo?
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-demo-data" hidden>
+            <p>
+              No. This site is a demonstration and does not document a live service's
+              verified security, retention, or deletion controls. Use fictional or
+              non-sensitive sample documents only.
+            </p>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <section id="terms-data-handling" class="container" aria-labelledby="terms-heading">
+      <h2 id="terms-heading">Summary of Terms &amp; Data Handling</h2>
+      <ul>
+        <li>
+          Customers are responsible for having the rights and appropriate authority to
+          upload documents and for choosing an appropriate purpose and access scope.
+        </li>
+        <li>
+          The production service must publish its retention and deletion process,
+          including applicable backup and subprocessor timelines; no fixed timeline is
+          promised by this demonstration.
+        </li>
+        <li>
+          For support or data-protection inquiries, contact the team through the
+          <a href="contact.html">Contact page</a> and identify the request as a DPO/privacy
+          inquiry if relevant.
+        </li>
+      </ul>
+      <p>
+        <strong>Academic demo notice:</strong> This page is an educational demonstration,
+        not legal advice, a binding contract, or a claim of verified production compliance.
+      </p>
+    </section>
+
+    <section id="faq-contact" class="container" aria-labelledby="faq-contact-heading">
+      <h2 id="faq-contact-heading">Still have a question?</h2>
+      <p>Contact our team to discuss your requirements and deployment options.</p>
+      <a class="btn btn-primary" href="contact.html">Contact DocuMind AI</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="partners.html">Partners</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>&copy; DocuMind AI</p>
+    </div>
+  </footer>
+</body>
+</html>

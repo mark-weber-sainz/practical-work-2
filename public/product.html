@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Ask questions about your organization's documents and get private, source-cited answers with DocuMind AI."
+  />
+  <title>Product | DocuMind AI</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/main.js" defer></script>
+  <script src="../js/demo.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html" aria-label="DocuMind AI home">
+        <span class="brand-mark">DM</span>
+        <span>DocuMind AI</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html" aria-current="page">Product</a>
+        <a href="partners.html">Partners</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="product-hero" class="container" aria-labelledby="product-heading">
+      <p class="eyebrow">Private AI for your organization</p>
+      <h1 id="product-heading">Your internal knowledge, instantly and 100% private.</h1>
+      <p>
+        Ask questions in natural language and get answers grounded in your own documents.
+        Every answer points back to its source document, page, and exact paragraph, so your
+        team can verify the evidence.
+      </p>
+      <p>
+        <strong>A zero-hallucination approach:</strong> DocuMind AI is designed to answer from
+        retrieved evidence and flag when the documents do not provide enough information,
+        rather than inventing a response.
+      </p>
+      <a class="btn btn-primary" href="contact.html">Request a demo</a>
+    </section>
+
+    <section id="workflow" class="container" aria-labelledby="workflow-heading">
+      <h2 id="workflow-heading">From documents to verified answers</h2>
+      <ol class="workflow-steps">
+        <li>
+          <h3>Secure upload</h3>
+          <p>Upload PDF, DOCX, and Excel files to your organization's private workspace.</p>
+        </li>
+        <li>
+          <h3>Encryption and semantic chunking</h3>
+          <p>Documents are encrypted and divided into meaningful text segments for retrieval.</p>
+        </li>
+        <li>
+          <h3>Private vector indexing</h3>
+          <p>Document segments are indexed in a private vector store for relevant search.</p>
+        </li>
+        <li>
+          <h3>Internal chat with verified citations</h3>
+          <p>
+            Ask a question and review the generated answer alongside citations and links to
+            its source passages.
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="use-cases" class="container" aria-labelledby="use-cases-heading">
+      <h2 id="use-cases-heading">Built for teams with knowledge to protect</h2>
+      <p>
+        The time savings below are illustrative pilot targets, not measured customer results.
+        Validate them against your team's baseline during a pilot.
+      </p>
+      <div class="use-case-grid">
+        <article class="use-case">
+          <h3>Small and medium-sized businesses (SMEs)</h3>
+          <p>
+            <strong>Problem:</strong> Staff spend time searching scattered process documents
+            for routine operational answers.
+          </p>
+          <p>
+            <strong>Illustrative benefit:</strong> Target reducing an internal answer lookup
+            from 15 minutes to 3 minutes (80% less search time).
+          </p>
+        </article>
+        <article class="use-case">
+          <h3>Law firms</h3>
+          <p>
+            <strong>Problem:</strong> Reviewing contracts and locating a relevant clause
+            across lengthy files can slow down case preparation.
+          </p>
+          <p>
+            <strong>Illustrative benefit:</strong> Target reducing a clause lookup from
+            20 minutes to 5 minutes (75% less search time), with a citation to verify.
+          </p>
+        </article>
+        <article class="use-case">
+          <h3>Clinics and healthcare teams</h3>
+          <p>
+            <strong>Problem:</strong> Staff may need to search internal administrative
+            protocols and policies while handling time-sensitive tasks.
+          </p>
+          <p>
+            <strong>Illustrative benefit:</strong> Target reducing an administrative protocol
+            lookup from 10 minutes to 2 minutes (80% less search time). Not a substitute for
+            clinical judgment or medical advice.
+          </p>
+        </article>
+        <article class="use-case">
+          <h3>Human Resources (HR)</h3>
+          <p>
+            <strong>Problem:</strong> HR teams repeatedly answer questions about leave,
+            benefits, and internal policies from multiple documents.
+          </p>
+          <p>
+            <strong>Illustrative benefit:</strong> Target reducing a policy lookup from
+            10 minutes to 2 minutes (80% less search time), with the relevant policy passage.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy" class="container" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Private by design, verifiable by your team</h2>
+      <p>
+        Keep document-based answers within a private knowledge workflow. Source citations
+        help employees check what the documents actually say before acting on an answer.
+        Configure access and deployment to match your organization's requirements.
+      </p>
+    </section>
+
+    <section id="product-demo" class="container" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Interactive RAG Simulator</h2>
+      <p id="demo-instructions">
+        Choose an example question to see how a document-grounded answer can include a source.
+        The sample content is fictional and for demonstration only.
+      </p>
+      <div class="demo-questions" role="group" aria-label="Example questions">
+        <button type="button" data-question-id="vacation-policy">What is the vacation policy?</button>
+        <button type="button" data-question-id="penalty-clause">Summarize the penalty clause</button>
+        <button type="button" data-question-id="warranty-days">How many days is the warranty?</button>
+      </div>
+      <p id="demo-status" class="demo-status" role="status" aria-live="polite" hidden>
+        Searching documents...
+      </p>
+      <div
+        id="demo-chat"
+        class="demo-chat"
+        role="log"
+        aria-label="Simulator conversation"
+        aria-describedby="demo-instructions"
+        aria-live="polite"
+        aria-relevant="additions"
+      ></div>
+      <template id="source-card-template">
+        <article class="source-card">
+          <p class="source-citation">Source: Contrato_Servicios_2026.pdf, Page 14, paragraph 3</p>
+        </article>
+      </template>
+    </section>
+
+    <section id="plans" class="container" aria-labelledby="plans-heading">
+      <h2 id="plans-heading">Plans that scale with your team</h2>
+      <ul class="plan-summary">
+        <li><strong>Starter:</strong> 0€/month — up to 50 documents.</li>
+        <li><strong>Pro:</strong> 49€/month, or 39€/month billed annually — up to 1,000 documents.</li>
+        <li><strong>Enterprise:</strong> Custom pricing, with on-premise deployment available.</li>
+      </ul>
+      <p>Plan details are indicative; confirm availability and terms with our team.</p>
+      <a class="btn btn-primary" href="contact.html">Talk to our team</a>
+    </section>
+
+    <section id="product-cta" class="container" aria-labelledby="product-cta-heading">
+      <h2 id="product-cta-heading">Make your internal knowledge easier to use.</h2>
+      <p>See how private, source-cited answers could fit your team's workflows.</p>
+      <a class="btn btn-primary" href="contact.html">Request a demo</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="partners.html">Partners</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>&copy; DocuMind AI</p>
+    </div>
+  </footer>
+</body>
+</html>
