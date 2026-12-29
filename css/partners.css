@@ -1,0 +1,35 @@
+/* =============================================================
+   DocuMind AI — Partners page overrides
+   Placeholder stylesheet. Partner-specific components (grid,
+   cards, CTA panel) will land in Push 4 together with the rest
+   of the fine component polish.
+   Owner: Person 4 (Lead Designer / CMO).
+   ============================================================= */
+
+/* Keep the page readable until Push 4 introduces the full
+   partners-grid / partner-card system. */
+.partners-page .partners-hero { padding-top: var(--space-16); padding-bottom: var(--space-12); }
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-5);
+}
+
+.partner-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.partner-card--cta {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+}
+
+.partner-actions { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+.plan-summary    { color: var(--color-text-muted); font-size: var(--fs-sm); }
