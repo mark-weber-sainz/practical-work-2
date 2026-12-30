@@ -4,74 +4,100 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Mark Weber Sainz</title>
-    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
     <header class="site-header">
-        <div class="container">
-            <a class="back-link" href="../team.html">&larr; Go back to Team</a>
-            <h1>About Mark Weber Sainz</h1>
-            <p class="subtitle">Computer Science Engineering Student · DocuMind AI Team</p>
+        <div class="container nav-wrapper">
+            <a class="brand" href="../index.html">
+                <span class="brand-mark">DM</span>
+                <span>DocuMind AI</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="product.html">Product</a>
+                <a href="team.html">Team</a>
+                <a href="blog.html">Blog</a>
+                <a href="partners.html">Partners</a>
+                <a href="faq.html">FAQ &amp; Legal</a>
+                <a class="btn btn-primary btn-sm" href="contact.html">Request Demo</a>
+            </nav>
         </div>
     </header>
 
-    <main class="container">
-        <section id="descripcion" class="card">
-            <h2>Brief Description</h2>
-            <p>
-                I am studying to become a Computer Science Engineer with the goal of working in the
-                video game industry in the future. Thanks to my university, I believe I have a great
-                opportunity to gain the skills and experience needed to build a strong career once I
-                finish my degree.
-            </p>
-        </section>
-
-        <section id="galeria" class="card">
-            <h2>Gallery</h2>
-            <div class="gallery-grid">
-                <figure>
-                    <img src="../images/foto_mia.jpg" alt="Portrait of Mark Weber Sainz">
-                    <figcaption>Profile photo</figcaption>
-                </figure>
-                <figure>
-                    <img src="../images/foto_oso.jpg" alt="Mark Weber Sainz personal photo">
-                    <figcaption>Personal photo</figcaption>
-                </figure>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <a class="btn btn-secondary btn-sm" href="team.html">&larr; Go back to Team</a>
+                <span class="eyebrow">DocuMind AI Team</span>
+                <h1>About Mark Weber Sainz</h1>
+                <p class="lead">
+                    I am studying to become a Computer Science Engineer with the goal of working in the
+                    video game industry in the future. Thanks to my university, I believe I have a great
+                    opportunity to gain the skills and experience needed to build a strong career once I
+                    finish my degree.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-secondary btn-sm" href="https://www.linkedin.com/in/mark-weber-65668a3a1" target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+                    <a class="btn btn-secondary btn-sm" href="https://github.com/mark-weber-sainz" target="_blank" rel="noopener noreferrer">
+                        GitHub
+                    </a>
+                </div>
             </div>
         </section>
 
-        <section id="cv" class="card">
-            <h2>Curriculum Vitae</h2>
-            <ul class="cv-list">
-                <li><strong>Education:</strong> Computer Science Engineering (in progress)</li>
-                <li><strong>Skills:</strong> HTML, CSS, Git, JavaScript, C, C#</li>
-                <li><strong>Languages:</strong> Spanish (Native), English</li>
-            </ul>
-            <p>
-                <a class="btn" href="CV_mark_weber_sainz.pdf" download="CV_Mark_Weber_Sainz.pdf">
-                    Download CV (PDF)
-                </a>
-            </p>
+        <section class="section section-muted">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Gallery</h2>
+                    <p>Real photographs of Mark Weber Sainz.</p>
+                </div>
+
+                <div class="grid-3">
+                    <article class="card">
+                        <img src="../assets/images/foto_mia.jpg" alt="Portrait of Mark Weber Sainz" width="100%">
+                        <p>Profile photo</p>
+                    </article>
+                    <article class="card">
+                        <img src="../assets/images/foto_oso.jpg" alt="Mark Weber Sainz personal photo" width="100%">
+                        <p>Personal photo</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section id="social" class="card">
-            <h2>Social Media</h2>
-            <p>Connect with me:</p>
-            <div class="social-links">
-                <a class="btn-outline" href="https://www.linkedin.com/in/mark-weber-65668a3a1" target="_blank" rel="noopener noreferrer">
-                    LinkedIn
-                </a>
-                <a class="btn-outline" href="https://github.com/mark-weber-sainz" target="_blank" rel="noopener noreferrer">
-                    GitHub
-                </a>
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Curriculum Vitae</h2>
+                    <p>Academic background, technical skills, and languages.</p>
+                </div>
+
+                <article class="card">
+                    <ul>
+                        <li><strong>Education:</strong> Computer Science Engineering (in progress)</li>
+                        <li><strong>Skills:</strong> HTML, CSS, Git, JavaScript, C, C#</li>
+                        <li><strong>Languages:</strong> Spanish (Native), English</li>
+                    </ul>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary btn-sm" href="../assets/docs/CV_mark_weber_sainz.pdf" download="CV_Mark_Weber_Sainz.pdf">
+                            Download CV (PDF)
+                        </a>
+                    </div>
+                </article>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
-        <div class="container">
-            <a href="../index.html">Go back to index</a>
+        <div class="container footer-row">
+            <p>DocuMind AI · Academic project (Practical Work II — LLMs).</p>
+            <div class="footer-links">
+                <a href="team.html">Go back to Team</a>
+            </div>
         </div>
     </footer>
 
