@@ -1,3 +1,39 @@
+# DocuMind AI
+
+**Your internal knowledge, instantly and 100% private.**
+
+DocuMind AI is a fictional startup created by four Computer Engineering students at Universidad Francisco de Vitoria for Practical Work II. It is a private assistant that answers questions about company documents and always shows the source. This README is the Design Detailed Document (DDD) of the project.
+
+- **Live website:** https://mark-weber-sainz.github.io/practical-work-2/
+- **Repository:** https://github.com/mark-weber-sainz/practical-work-2
+
+| Member | Role |
+| --- | --- |
+| Mark Weber Sainz | CEO + CFO |
+| Gabriel Madalena Beaudet | CTO |
+| Dan Swah Kilumu | CPO + COO |
+| Pablo Cornejo Garrido | Lead Designer (UX/UI) + CMO |
+
+## Sitemap
+
+```mermaid
+graph TD
+  Home[index.html] --> About[about.html]
+  Home --> Product[product.html]
+  Home --> Team[team.html]
+  Home --> Blog[blog.html]
+  Home --> Partners[partners.html]
+  Home --> FAQ[faq.html]
+  Home --> Contact[contact.html]
+  Team --> M1[member1.html]
+  Team --> M2[member2.html]
+  Team --> M3[member3.html]
+  Team --> M4[member4.html]
+  Error[404.html] --> Home
+```
+
+All the pages share the same menu and footer. Except `index.html` and `404.html`, they are inside `public/`.
+
 ## 1. Product Design
 
 DocuMind AI is a Retrieval-Augmented Generation (RAG) enterprise assistant designed to answer questions over internal company documents such as contracts, HR policies, technical manuals, and PDFs with exact page and paragraph citations and GDPR-aligned privacy controls.
@@ -23,6 +59,8 @@ The 4-person team structured ownership around complementary strengths, career in
 | CPO & COO | Product UX, workflows, release coordination | Translates RAG capabilities into clear user journeys, demos, and milestone tracking. |
 | Lead Designer & CMO | Visual system, brand voice, content & outreach | Maintains `css/style.css`, editorial copy, and member-page presentation. |
 
+Each person took the area they liked the most, and we divided the work so that the four of us together covered everything a startup needs.
+
 Individual team pages complement these roles with personal bios, real (non-AI) photographs, CVs, and social links so accountability is transparent.
 
 ## 3. Technologies Used
@@ -31,11 +69,15 @@ The application follows a static-first web archetype tailored for GitHub Pages:
 
 **HTML5:** Semantic multi-page structure (`index.html` and `404.html` at the root; secondary views under `public/`), keeping auxiliary blocks in `<aside>` and avoiding inline scripts or styles on member profiles.
 
-**CSS3:** Centralized design tokens and layout primitives in `css/style.css`, paired with focused stylesheets where needed (such as `css/partners.css` and `css/team-profile.css`) so visual rules stay modular without bloating global styles.
+**CSS3:** Centralized design tokens and layout primitives in `css/style.css`, paired with focused stylesheets where needed (`css/product.css`, `css/faq.css` and `css/partners.css`) so visual rules stay modular without bloating global styles.
 
 **Client-Side JavaScript:** Lightweight, progressive scripts (such as navigation toggling, the RAG simulator on `product.html`, and client-side validation/feedback on `contact.html`) with no backend database persistence.
 
 **Static Assets & Data:** Compressed real photographs and downloadable PDF CVs organized under `assets/images/` and `assets/docs/` (or their corresponding `public/assets/` paths).
+
+**Technical notes:** The site uses relative paths because GitHub Pages publishes it inside `/practical-work-2/`. Only `404.html` uses paths that start with `/practical-work-2/`, because it can appear from any folder. The simulator answers are fictional and written in `public/js/demo.js`, so no real AI model is called.
+
+**Use of AI tools:** We used Claude to help design and write part of the website, including the CSS, the about, team and blog pages, some scripts, the final corrections and part of this document. The code is organised in this way: `css/base.css` keeps colours, sizes and spacing as variables, `css/style.css` has the general layout, `css/components.css` has the reusable parts, and each script in `public/js/` does only one thing (menu, simulator, prices, FAQ or contact form).
 
 ## 4. Partner Selection
 
