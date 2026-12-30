@@ -12,29 +12,24 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-wrapper">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" >DM</span>
-        <span>DocuMind AI</span>
-      </a>
-
-      <button
-        class="nav-toggle"
-        type="button"
-      >
-        Menú
-      </button>
-
-      <nav id="main-nav" class="main-nav" >
-        <a href="public/product.html">Product</a>
-        <a href="public/team.html">Team</a>
-        <a href="public/blog.html">Blog</a>
-        <a href="public/partners.html">Partners</a>
-        <a href="public/faq.html">Legal</a>
-        <a class="btn btn-primary btn-sm" href="public/contact.html">ask for demo</a>
-      </nav>
-    </div>
-  </header>
+  <div class="container nav-wrapper">
+    <a class="brand" href="index.html" aria-label="DocuMind AI home">
+      <span class="brand-mark" aria-hidden="true">DM</span>
+      <span>DocuMind AI</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="public/about.html">About</a>
+      <a href="public/product.html">Product</a>
+      <a href="public/team.html">Team</a>
+      <a href="public/blog.html">Blog</a>
+      <a href="public/partners.html">Partners</a>
+      <a href="public/faq.html">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="public/contact.html">Request a demo</a>
+    </nav>
+  </div>
+</header>
 <main>
     <section class="hero">
       <div class="container hero-grid">
@@ -188,12 +183,14 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-row">
-      <p>DocuMind AI · Academic project.</p>
-      <div class="footer-links">
-        <a href="public/faq.html">Legal Advice</a>
-        <a href="public/contact.html">Contact</a>
-        <a href="404.html">404 status</a>
-      </div>
-    </div>
-  </footer>
+  <div class="container footer-row">
+    <p>&copy; DocuMind AI · Academic project.</p>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="public/about.html">About</a>
+      <a href="public/product.html">Product</a>
+      <a href="public/team.html">Team</a>
+      <a href="public/faq.html">FAQ</a>
+      <a href="public/contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
