@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="DocuMind AI design system — palette, typography, spacing and components used across the static site."
+  />
+  <title>Style Guide | DocuMind AI</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .swatch {
+      border-radius: var(--radius-md);
+      padding: var(--space-5);
+      color: #fff;
+      font-weight: var(--fw-semibold);
+      min-height: 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--color-border);
+    }
+    .swatch small {
+      font-family: var(--font-mono);
+      font-size: var(--fs-xs);
+      opacity: 0.85;
+      margin-top: var(--space-2);
+    }
+    .type-sample { margin: var(--space-3) 0; }
+    .type-sample small { color: var(--color-text-muted); font-family: var(--font-mono); font-size: var(--fs-xs); }
+    .space-demo {
+      background: var(--color-accent);
+      border-radius: var(--radius-sm);
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: var(--space-4);
+    }
+    .space-row { display: flex; align-items: center; margin-bottom: var(--space-3); color: var(--color-text-muted); font-family: var(--font-mono); font-size: var(--fs-sm); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html" aria-label="DocuMind AI home">
+        <span class="brand-mark" aria-hidden="true">DM</span>
+        <span>DocuMind AI</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="partners.html">Partners</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="team.html">Team</a>
+        <a class="btn btn-primary btn-sm" href="product.html">Request a demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Design system</span>
+        <h1>Style guide</h1>
+        <p class="lead" style="color: rgba(226, 232, 240, 0.85); max-width: 55ch;">
+          The visual language of DocuMind AI in one page — tokens, typography,
+          and the components every page is built from. Reference systems:
+          Stripe and Linear.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Palette ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Color palette</h2>
+          <p>Slate &amp; Indigo from Tailwind. All colors declared as CSS variables in <code>base.css</code>.</p>
+        </div>
+
+        <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+          <div class="swatch" style="background:#1e293b;">Primary<small>#1e293b · slate-800</small></div>
+          <div class="swatch" style="background:#4f46e5;">Accent<small>#4f46e5 · indigo-600</small></div>
+          <div class="swatch" style="background:#4338ca;">Accent hover<small>#4338ca · indigo-700</small></div>
+          <div class="swatch" style="background:#eef2ff; color:#4f46e5;">Accent soft<small>#eef2ff · indigo-50</small></div>
+          <div class="swatch" style="background:#0f172a;">Text<small>#0f172a · slate-900</small></div>
+          <div class="swatch" style="background:#475569;">Text muted<small>#475569 · slate-600</small></div>
+          <div class="swatch" style="background:#f8fafc; color:#0f172a;">Background muted<small>#f8fafc · slate-50</small></div>
+          <div class="swatch" style="background:#f59e0b;">Focus<small>#f59e0b · amber-500</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Typography ===== -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Typography</h2>
+          <p>Inter, 400 / 500 / 600 / 700 / 800. Scale ratio 1.25 · 9-step modular scale.</p>
+        </div>
+
+        <div class="card" style="max-width: 760px; margin: 0 auto;">
+          <div class="type-sample"><h1 style="margin:0;">Heading 1 · 36 px</h1><small>fs-4xl · extrabold</small></div>
+          <div class="type-sample"><h2 style="margin:0;">Heading 2 · 30 px</h2><small>fs-3xl · bold</small></div>
+          <div class="type-sample"><h3 style="margin:0;">Heading 3 · 20 px</h3><small>fs-xl · bold</small></div>
+          <div class="type-sample"><p style="margin:0; font-size: var(--fs-lg);">Lead · 18 px — the quick brown fox jumps over the lazy dog.</p><small>fs-lg · regular</small></div>
+          <div class="type-sample"><p style="margin:0;">Body · 16 px — the quick brown fox jumps over the lazy dog.</p><small>fs-base · regular</small></div>
+          <div class="type-sample"><p style="margin:0; color: var(--color-text-muted); font-size: var(--fs-sm);">Small muted · 14 px — the quick brown fox jumps over the lazy dog.</p><small>fs-sm · regular</small></div>
+          <div class="type-sample"><span class="eyebrow">Eyebrow label</span><br><small>fs-xs · semibold · uppercase · letter-spacing 0.08em</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Spacing ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Spacing scale</h2>
+          <p>4 px base. Tokens from <code>--space-1</code> (4 px) to <code>--space-20</code> (80 px).</p>
+        </div>
+        <div class="card" style="max-width: 640px; margin: 0 auto;">
+          <div class="space-row"><span class="space-demo" style="width:4px;  height:16px;"></span>--space-1 · 4&nbsp;px</div>
+          <div class="space-row"><span class="space-demo" style="width:8px;  height:16px;"></span>--space-2 · 8&nbsp;px</div>
+          <div class="space-row"><span class="space-demo" style="width:12px; height:16px;"></span>--space-3 · 12&nbsp;px</div>
+          <div class="space-row"><span class="space-demo" style="width:16px; height:16px;"></span>--space-4 · 16&nbsp;px</div>
+          <div class="space-row"><span class="space-demo" style="width:24px; height:16px;"></span>--space-6 · 24&nbsp;px</div>
+          <div class="space-row"><span class="space-demo" style="width:32px; height:16px;"></span>--space-8 · 32&nbsp;px</div>
+          <div class="space-row"><span class="space-demo" style="width:48px; height:16px;"></span>--space-12 · 48&nbsp;px</div>
+          <div class="space-row"><span class="space-demo" style="width:64px; height:16px;"></span>--space-16 · 64&nbsp;px</div>
+          <div class="space-row"><span class="space-demo" style="width:80px; height:16px;"></span>--space-20 · 80&nbsp;px</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Buttons ===== -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Buttons</h2>
+          <p>Primary for the main action, secondary for inverse surfaces, small variant for nav and tight slots.</p>
+        </div>
+        <div class="card" style="display:flex; gap: var(--space-3); flex-wrap: wrap; justify-content: center; max-width: 720px; margin: 0 auto;">
+          <a class="btn btn-primary">Primary action</a>
+          <a class="btn btn-primary btn-sm">Primary · small</a>
+          <a class="btn" style="background:var(--color-primary); color:#fff;">On dark</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Components quick ref ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Components in the system</h2>
+          <p>Every class is defined in <code>components.css</code> and documented in the README.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><h3>FAQ accordion</h3><p><code>.faq-item</code> · <code>.faq-question</code> · <code>.faq-answer</code></p></article>
+          <article class="card"><h3>RAG demo chat</h3><p><code>.demo-chat</code> · <code>.demo-questions</code> · <code>.source-card</code></p></article>
+          <article class="card"><h3>Pricing cards</h3><p><code>.pricing-grid</code> · <code>.price-card</code> · <code>.price-card.popular</code></p></article>
+          <article class="card"><h3>Workflow steps</h3><p><code>.workflow-steps</code> with CSS counters</p></article>
+          <article class="card"><h3>Use-case grid</h3><p><code>.use-case-grid</code> · <code>.use-case</code></p></article>
+          <article class="card"><h3>Toast</h3><p><code>.toast.success</code> · <code>.toast.error</code></p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; DocuMind AI · Academic project.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="about.html">About</a>
+        <a href="team.html">Team</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
