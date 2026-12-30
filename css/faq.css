@@ -1,0 +1,28 @@
+/* DocuMind AI - FAQ page only */
+.faq-hero {
+  background: linear-gradient(180deg, var(--color-primary) 0%, #0b1120 100%);
+  color: #e2e8f0;
+  padding: var(--space-16) 0;
+}
+.faq-hero h1 { color: #fff; font-size: var(--fs-5xl); }
+.faq-hero p:not(.eyebrow) { max-width: 60ch; font-size: var(--fs-lg); }
+.faq-hero .eyebrow { background: rgba(79, 70, 229, 0.25); color: #c7d2fe; }
+
+/* Links that jump to each category */
+.faq-categories { display: block; padding-top: var(--space-8); padding-bottom: var(--space-8); }
+.faq-categories ul { display: flex; flex-wrap: wrap; gap: var(--space-3); list-style: none; margin: 0; padding: 0; }
+.faq-categories li { margin: 0; }
+.faq-categories a {
+  display: block;
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-full);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--fs-sm);
+}
+#faq-list { padding-bottom: var(--space-16); }
+.faq-category { margin-bottom: var(--space-12); }
+.faq-item h3 { margin: 0; }
+.faq-answer ul { margin-bottom: var(--space-4); }
+
+@media (max-width: 720px) { .faq-hero h1 { font-size: var(--fs-4xl); } }
+#faq-list ~ section { padding-bottom: var(--space-10); }

@@ -9,13 +9,15 @@
   />
   <title>Team | DocuMind AI</title>
   <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
   <script src="js/main.js" defer></script>
+  <link rel="icon" href="assets/images/logo.svg" />
 </head>
 <body>
   <header class="site-header">
   <div class="container nav-wrapper">
     <a class="brand" href="../index.html" aria-label="DocuMind AI home">
-      <span class="brand-mark" aria-hidden="true">DM</span>
+      <img class="brand-logo" src="assets/images/logo.svg" alt="" />
       <span>DocuMind AI</span>
     </a>
     <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
@@ -39,7 +41,7 @@
         <span class="eyebrow">Our team</span>
         <h1>Four roles. One private knowledge assistant.</h1>
         <p class="lead" style="color: rgba(226, 232, 240, 0.85); max-width: 60ch;">
-          DocuMind AI is built by a cross-functional team of second-year Computer
+          DocuMind AI is built by a cross-functional team of Computer
           Engineering students at Universidad Francisco de Vitoria. Each role owns a
           slice of the product — from business model to visual identity.
         </p>
@@ -50,26 +52,35 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Meet the team</h2>
-          <p>Click a profile to read each member's background, skills, and CV.</p>
+          <h2>Organisation chart</h2>
+          <p>Click on a person to open their personal page.</p>
         </div>
 
-        <div class="nav-cards">
-          <a class="nav-card" href="member1.html">
+        <div class="org-chart">
+          <a class="org-card org-lead" href="member1.html">
+            <img src="assets/images/member1_avatar.webp" alt="Mark Weber Sainz" />
             <strong>Mark Weber Sainz</strong>
-            <span>CEO &amp; CFO — Product vision, business model, pricing and partners.</span>
+            <span class="org-role">CEO &amp; CFO</span>
+            <span>Vision, business model, pricing and partners.</span>
           </a>
-          <a class="nav-card" href="member2.html">
-            <strong>Member 2</strong>
-            <span>CTO — Static-site architecture, GitHub Pages, JavaScript and QA.</span>
+          <div class="org-line"></div>
+          <a class="org-card" href="member2.html">
+            <div class="org-initials" aria-hidden="true">GM</div>
+            <strong>Gabriel Madalena Beaudet</strong>
+            <span class="org-role">CTO</span>
+            <span>Site architecture, GitHub Pages and JavaScript.</span>
           </a>
-          <a class="nav-card" href="member3.html">
+          <a class="org-card" href="member3.html">
+            <img src="assets/images/member3_1.webp" alt="Dan Swah Kilumu" />
             <strong>Dan Swah Kilumu</strong>
-            <span>CPO &amp; COO — Product definition, use cases, FAQ and operations.</span>
+            <span class="org-role">CPO &amp; COO</span>
+            <span>Product definition, use cases, FAQ and operations.</span>
           </a>
-          <a class="nav-card" href="member4.html">
+          <a class="org-card" href="member4.html">
+            <img src="assets/images/member4_pro.webp" alt="Pablo Cornejo Garrido" />
             <strong>Pablo Cornejo Garrido</strong>
-            <span>Lead Designer (UX/UI) &amp; CMO — Visual identity, brand voice and blog.</span>
+            <span class="org-role">Lead Designer &amp; CMO</span>
+            <span>Visual identity, brand voice and blog.</span>
           </a>
         </div>
       </div>
@@ -91,8 +102,8 @@
             <h3>Clear ownership</h3>
             <p>
               Every page in the sitemap has a single owner. Shared files — the global
-              stylesheet, the design tokens, the README — follow a documented review
-              flow so that no change surprises the rest of the team.
+              stylesheet, the design tokens, the README — are used by
+              everyone, so we tell the team before changing them.
             </p>
           </article>
           <article class="card">
@@ -106,7 +117,7 @@
           <article class="card">
             <h3>Accessibility &amp; honesty</h3>
             <p>
-              Pages are tested with keyboard navigation and visible focus. The product
+              Buttons and links show a visible focus when you use the keyboard. The product
               content never promises verified compliance or zero errors — only the
               behavior the concept actually tries to deliver.
             </p>
@@ -120,7 +131,7 @@
       <div class="container">
         <div class="section-head">
           <h2>What we stand for</h2>
-          <p>Three principles we try to apply to every decision — technical and otherwise.</p>
+          <p>Two principles we try to apply to every decision — technical and otherwise.</p>
         </div>
 
         <div class="testimonials-grid">
