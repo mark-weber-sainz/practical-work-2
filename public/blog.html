@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="DocuMind AI blog — articles on private RAG, GDPR and AI, LLM selection, and real-world document assistant use cases."
+  />
+  <title>Blog | DocuMind AI</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html" aria-label="DocuMind AI home">
+        <span class="brand-mark" aria-hidden="true">DM</span>
+        <span>DocuMind AI</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="partners.html">Partners</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a href="team.html">Team</a>
+        <a class="btn btn-primary btn-sm" href="product.html">Request a demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Blog &amp; insights</span>
+        <h1>Notes on private RAG, document AI, and the GDPR.</h1>
+        <p class="lead" style="color: rgba(226, 232, 240, 0.85); max-width: 60ch;">
+          Short pieces written by the DocuMind AI team on retrieval-augmented
+          generation, enterprise AI governance, and how organizations can get value
+          from language models without giving away their documents.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Featured article ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured article</h2>
+          <p>The idea behind the product, explained in plain language.</p>
+        </div>
+
+        <article class="card" aria-labelledby="post-1-title">
+          <span class="eyebrow">RAG fundamentals · 6 min read</span>
+          <h3 id="post-1-title" style="font-size: var(--fs-2xl);">
+            What is RAG, and why it changes internal knowledge management
+          </h3>
+          <p>
+            Retrieval-Augmented Generation is the simple idea that a language model
+            should not answer from memory alone. Instead, it searches a private index
+            of the organization's own documents first, then writes its answer only
+            from the passages it retrieved.
+          </p>
+          <p>
+            The practical effect is twofold. First, the answer is grounded: every
+            sentence can be traced back to a specific document, page, and paragraph.
+            Second, the model's general knowledge stops being the source of truth —
+            your contracts, policies, and manuals are. If the retrieved passages do
+            not cover the question, the system is instructed to say so rather than
+            improvise.
+          </p>
+          <p>
+            For a 200-person company with a decade of PDFs scattered across shared
+            drives, this changes the daily experience of looking something up. Not
+            because the files move, but because asking a plain-language question
+            becomes a reliable way to reach the right paragraph of the right file in
+            a few seconds, and never the wrong one with no way to tell.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Article grid ===== -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>More from the team</h2>
+          <p>Short reads on governance, provider choice, and real-world use cases.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" aria-labelledby="post-2-title">
+            <span class="eyebrow">Governance · 4 min</span>
+            <h3 id="post-2-title">
+              GDPR, AI and confidential files: what to check before using ChatGPT at work
+            </h3>
+            <p>
+              Public chat services make a quiet trade: you get the answer, they get
+              the context. For organizations with regulated data, that trade is
+              rarely acceptable. A short checklist of what to clarify with your legal
+              team before pasting a single contract.
+            </p>
+          </article>
+
+          <article class="card" aria-labelledby="post-3-title">
+            <span class="eyebrow">Case study · 5 min</span>
+            <h3 id="post-3-title">
+              How a mid-size law firm could save 10 hours a week on clause lookup
+            </h3>
+            <p>
+              A fictional but realistic walk-through of the daily workflow of a
+              junior associate — before and after a private RAG assistant. Where the
+              hours go today, and which ones the product can actually remove without
+              taking the lawyer out of the loop.
+            </p>
+          </article>
+
+          <article class="card" aria-labelledby="post-4-title">
+            <span class="eyebrow">Technology · 3 min</span>
+            <h3 id="post-4-title">
+              Why we chose European LLM providers for the Starter plan
+            </h3>
+            <p>
+              A quick note on why Mistral AI's open-weight models and European
+              hosting matter for GDPR-conscious customers, and how this decision
+              shapes the Starter and Pro plans' architecture.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Newsletter CTA ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Stay in the loop</h2>
+          <p>
+            One short email a month with the new articles and a quick product update.
+            No marketing noise. Unsubscribe in one click.
+          </p>
+        </div>
+
+        <form class="card" style="max-width: 480px; margin: 0 auto;" aria-label="Newsletter signup">
+          <label for="newsletter-email" style="display: block; font-weight: var(--fw-semibold); margin-bottom: var(--space-2);">
+            Your email
+          </label>
+          <input
+            type="email"
+            id="newsletter-email"
+            name="email"
+            placeholder="you@company.com"
+            required
+            style="margin-bottom: var(--space-3);"
+          />
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            Subscribe
+          </button>
+          <p style="color: var(--color-text-muted); font-size: var(--fs-xs); margin-top: var(--space-3); margin-bottom: 0;">
+            Academic project — form is a UI mock-up and does not send data.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; DocuMind AI · Academic project.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="faq.html">Legal</a>
+        <a href="about.html">About</a>
+        <a href="team.html">Team</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
