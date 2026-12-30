@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Request Demo — DocuMind AI</title>
+  <meta
+    name="description"
+    content="Contact DocuMind AI to request a product demo, ask a question, or propose a partnership."
+  />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">DM</span>
+        <span>DocuMind AI</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="product.html">Product</a>
+        <a href="team.html">Team</a>
+        <a href="blog.html">Blog</a>
+        <a href="partners.html">Partners</a>
+        <a href="faq.html">FAQ &amp; Legal</a>
+        <a class="btn btn-primary btn-sm" href="contact.html">Request Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Contact &amp; Demo Request</span>
+        <h1>Talk to the DocuMind AI team</h1>
+        <p class="lead">
+          Request a personalized demo, send an enquiry, or propose a partnership.
+          This front-end form validates your input in the browser and gives instant feedback
+          without storing data on a backend server.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card">
+            <h3>Demo Request</h3>
+            <p>See how RAG with exact page and paragraph citations works on sample internal documents.</p>
+          </article>
+          <article class="card">
+            <h3>Partnerships</h3>
+            <p>Connect with us regarding LLM providers, vector databases, or pilot integrations.</p>
+          </article>
+          <article class="card">
+            <h3>Response Time</h3>
+            <p>Academic project demo notice: submissions are simulated client-side for Practical Work II.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Send us a message</h2>
+          <p>Fields marked with * are required.</p>
+        </div>
+
+        <article class="card">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="full-name">Full name *</label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                placeholder="Jane Doe"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Work email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="jane.doe@company.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="company">Company / Organization</label>
+              <input
+                type="text"
+                id="company"
+                name="company"
+                placeholder="Acme Corp"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="reason">Enquiry type *</label>
+              <select id="reason" name="reason" required>
+                <option value="">Select an option...</option>
+                <option value="demo">Request a Demo</option>
+                <option value="sales">Pricing &amp; Plans</option>
+                <option value="partnership">Partnership Proposal</option>
+                <option value="support">General Enquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell us about your document workflows, team size, or question..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>
+                <input type="checkbox" id="privacy" name="privacy" required />
+                I understand this is a front-end demo form and no data is saved to a server. *
+              </label>
+            </div>
+
+            <div class="hero-actions">
+              <button type="submit" class="btn btn-primary">Send message</button>
+              <button type="reset" class="btn btn-secondary">Clear form</button>
+            </div>
+
+            <div id="form-feedback" role="status"></div>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>DocuMind AI · Academic project (Practical Work II — LLMs).</p>
+      <div class="footer-links">
+        <a href="faq.html">Legal notice</a>
+        <a href="team.html">Team</a>
+        <a href="../404.html">404 status</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/contact.js" defer></script>
+</body>
+</html>
